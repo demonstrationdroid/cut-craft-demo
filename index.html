@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cut & Craft Barbershop</title>
+
+<!-- Scissors Favicon -->
+<link rel="icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+<text y='0.9em' font-size='90'>✂️</text>
+</svg>">
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',sans-serif;background:#111;color:#fff;}
+
+header{
+  position:fixed;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#000;
+  z-index:1000;
+}
+
+header h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:28px;
+  letter-spacing:2px;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:25px;
+  font-size:14px;
+  text-transform:uppercase;
+}
+
+.btn-primary{
+  background:#d4af37;
+  color:#000;
+  padding:10px 20px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.hero{
+  height:100vh;
+  background:url('https://images.pexels.com/photos/3998414/pexels-photo-3998414.jpeg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding:0 8%;
+  position:relative;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+}
+
+.hero-content{
+  position:relative;
+  max-width:600px;
+}
+
+.hero h2{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:70px;
+  letter-spacing:2px;
+  margin-bottom:20px;
+}
+
+.hero span{
+  color:#d4af37;
+}
+
+section{
+  padding:80px 8%;
+}
+
+.section-title{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:40px;
+  margin-bottom:40px;
+  text-align:center;
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.service{
+  background:#1a1a1a;
+  padding:30px;
+  border:1px solid #222;
+  text-align:center;
+}
+
+.service h4{
+  margin-bottom:10px;
+}
+
+.price{
+  color:#d4af37;
+  font-weight:600;
+  margin-top:10px;
+}
+
+.barbers{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.barber{
+  background:#1a1a1a;
+  text-align:center;
+}
+
+.barber img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.barber h4{
+  margin-top:15px;
+}
+
+.testimonials{
+  max-width:800px;
+  margin:auto;
+  text-align:center;
+}
+
+.testimonial{
+  margin-bottom:30px;
+}
+
+.cta{
+  background:#d4af37;
+  color:#000;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+footer{
+  background:#000;
+  text-align:center;
+  padding:25px;
+  font-size:14px;
+}
+
+.sticky-book{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#d4af37;
+  color:#000;
+  padding:15px 25px;
+  font-weight:600;
+  text-decoration:none;
+  box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+@media(max-width:768px){
+  .hero h2{font-size:45px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>CUT & CRAFT</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#barbers">Barbers</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#book" class="btn-primary">Book Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>PRECISION.<br><span>STYLE.</span><br>CONFIDENCE.</h2>
+    <p>Modern cuts. Classic service. Trusted by 2,000+ local clients.</p>
+    <a href="#book" class="btn-primary">Schedule Appointment</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services">
+    <div class="service">
+      <h4>Skin Fade</h4>
+      <p>Clean fade with razor finish.</p>
+      <p class="price">$35</p>
+    </div>
+    <div class="service">
+      <h4>Haircut & Beard</h4>
+      <p>Precision cut with beard shaping.</p>
+      <p class="price">$50</p>
+    </div>
+    <div class="service">
+      <h4>Hot Towel Shave</h4>
+      <p>Traditional straight razor shave.</p>
+      <p class="price">$30</p>
+    </div>
+  </div>
+</section>
+
+<section id="barbers">
+  <h2 class="section-title">Meet The Barbers</h2>
+  <div class="barbers">
+    <div class="barber">
+      <img src="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg" alt="">
+      <h4>Mike</h4>
+      <p>10 Years Experience</p>
+    </div>
+    <div class="barber">
+      <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg" alt="">
+      <h4>Jamal</h4>
+      <p>Fade Specialist</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2 class="section-title">Client Reviews</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      ⭐⭐⭐⭐⭐  
+      <p>"Best fade in the city. Always consistent."</p>
+    </div>
+    <div class="testimonial">
+      ⭐⭐⭐⭐⭐  
+      <p>"Professional shop, easy booking, great atmosphere."</p>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="cta">
+  <h2>READY FOR YOUR NEXT CUT?</h2>
+  <p>Walk‑ins welcome. Online booking available 24/7.</p>
+</section>
+
+<footer>
+  📍 125 Main Street | 📞 (555) 444‑8899  
+  <br>© 2026 Cut & Craft Barbershop
+</footer>
+
+<a href="#book" class="sticky-book">Book Now</a>
+
+</body>
+</html>
